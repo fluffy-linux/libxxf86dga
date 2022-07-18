@@ -918,7 +918,7 @@ DGAMapPhysical(
 	return False;
 #elif defined (__UNIXOS2__)
     /*
-     * Dragon warning here! /dev/pmap$ is never closed, except on progam exit.
+     * Dragon warning here! /dev/pmap$ is never closed, except on program exit.
      * Consecutive calling of this routine will make PMAP$ driver run out
      * of memory handles. Some umap/close mechanism should be provided
      */
