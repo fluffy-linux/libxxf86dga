@@ -1,7 +1,7 @@
 
 # Initialize Autoconf
 AC_PREREQ([2.60])
-AC_INIT([libXxf86dga], [1.1.6],
+AC_INIT([libXxf86dga], [1.1.7],
         [https://gitlab.freedesktop.org/xorg/lib/libxxf86dga/-/issues],
         [libXxf86dga])
 AC_CONFIG_SRCDIR([Makefile.am])
